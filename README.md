@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Muhammad Talha Iqbal 👋
 
-<!--
-**Talha2022/Talha2022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Who am I
+I'm a Full Stack Software Engineer from Karachi, Pakistan, with a BS in Software Engineering from NED University. I've built client web applications for businesses in the UAE and GCC, including admin panels, payment integrations and bilingual English/Arabic interfaces.
 
-Here are some ideas to get you started:
+## What I'm currently working on
+- Improving my projects:
+  - **SnapSend**: AI receipt scanner and expense tracker (React, Node.js, Python, Redis, Docker, Kubernetes)
+  - **GigMatch AI**: cloud-native candidate-matching platform (ASP.NET Core 8, React, PostgreSQL, AWS ECS, SQS)
+- Looking for software engineering opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I use
+- **Languages:** JavaScript, TypeScript, PHP, Python, C#, HTML, CSS
+- **Frontend:** React, Next.js, Inertia.js, Tailwind CSS, Bootstrap
+- **Backend:** Node.js, Express.js, Laravel, Filament, ASP.NET Core, REST APIs
+- **Databases:** MySQL, MongoDB, PostgreSQL, Firebase
+- **Cloud & DevOps:** AWS, Docker, Kubernetes, GitHub Actions
+- **Testing & workflow:** Git, Postman, Jest, Cypress, Agile/Scrum
+
+## How to reach me
+- **Email:** mtalhaiqbalrao@gmail.com
+- **LinkedIn:** [muhammad-talha-iqbal](https://linkedin.com/in/muhammad-talha-iqbal)
